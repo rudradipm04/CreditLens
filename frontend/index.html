@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CreditLens — Credit intelligence</title>
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body class="landing">
+    <header class="nav"><a class="brand" href="/"><span class="logo">◈</span> CreditLens<span class="dot">.</span></a>
+        <nav><a href="#platform">Platform</a><a href="#method">Methodology</a><a href="#faq">FAQ</a></nav><a class="btn"
+            href="/workspace">Open workspace ↗</a>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-copy"><span class="eyebrow">● EXPLAINABLE CREDIT INTELLIGENCE</span>
+                <h1>See risk clearly.<br><em>Lend with confidence.</em></h1>
+                <p>Understand the probability of default, uncover the drivers of credit risk and make more informed
+                    lending decisions with explainable AI.</p>
+                <div class="actions"><a class="btn" href="/workspace#assessment">Start risk assessment →</a><a
+                        class="btn ghost" href="#platform">Explore platform</a></div><small>Calibrated XGBoost ·
+                    TreeSHAP · Human-led decisions</small>
+            </div>
+            <div class="preview">
+                <div class="preview-top"><span>◈ CreditLens / Model intelligence</span><span>● Held-out test</span>
+                </div>
+                <div class="preview-body"><span class="eyebrow">MODEL PERFORMANCE</span>
+                    <h2>Risk, made visible.</h2>
+                    <div class="preview-metrics" id="heroMetrics">Loading model metrics…</div>
+                    <h3>Observed default rate by risk band</h3>
+                    <div id="heroChart"></div><small>Historical test data · Not live lending activity</small>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="platform"><span class="eyebrow">THE PLATFORM / 01</span>
+            <h2>Clarity at every decision.</h2>
+            <p>One workspace for individual assessments, portfolio analysis and transparent model evaluation.</p>
+            <div class="bento">
+                <article><span>01 / DECISION ENGINE</span>
+                    <h3>Assess with context.</h3>
+                    <p>Calibrated default probabilities, lending recommendations and actionable feature explanations.
+                    </p><a href="/workspace#assessment">Assess an applicant →</a>
+                </article>
+                <article><span>02 / SCALE</span>
+                    <h3>Batch scoring</h3>
+                    <p>Upload applications and export risk classifications.</p><a href="/workspace#batch">Explore batch
+                        scoring →</a>
+                </article>
+                <article><span>03 / INTELLIGENCE</span>
+                    <h3>Portfolio insights</h3>
+                    <p>Explore historical risk patterns and data quality.</p><a href="/workspace#portfolio">Explore
+                        insights →</a>
+                </article>
+                <article><span>04 / TRANSPARENCY</span>
+                    <h3>Open the black box.</h3>
+                    <p>Compare algorithms, inspect calibration and understand TreeSHAP contributions.</p><a
+                        href="/workspace#model">Explore model lab →</a>
+                </article>
+            </div>
+        </section>
+        <section class="section tinted" id="method"><span class="eyebrow">HOW IT WORKS / 02</span>
+            <h2>From application to explanation.</h2>
+            <div class="three">
+                <article><b>01</b>
+                    <h3>Enter applicant details</h3>
+                    <p>Provide financial, credit and loan information.</p>
+                </article>
+                <article><b>02</b>
+                    <h3>Evaluate risk</h3>
+                    <p>The trained model estimates calibrated default probability.</p>
+                </article>
+                <article><b>03</b>
+                    <h3>Review the evidence</h3>
+                    <p>Inspect risk drivers and alternative loan amounts before human review.</p>
+                </article>
+            </div>
+            <h3>Built for lending research</h3>
+            <p>Explore decision-support workflows for banks, NBFCs, lending institutions and financial analysts.
+                Academic prototype; not validated for production lending.</p>
+        </section>
+        <section class="section" id="faq"><span class="eyebrow">QUESTIONS / 03</span>
+            <h2>Understand the technology.</h2>
+            <details>
+                <summary>Does CreditLens make final lending decisions?</summary>
+                <p>No. It provides recommendations for human review.</p>
+            </details>
+            <details>
+                <summary>How are predictions explained?</summary>
+                <p>TreeSHAP measures feature contributions to the raw XGBoost score.</p>
+            </details>
+            <details>
+                <summary>Where do the metrics come from?</summary>
+                <p>The supplied trained model artifacts and historical public dataset.</p>
+            </details>
+        </section>
+        <section class="section finalcta">
+            <h2>Bring clarity to credit risk.</h2><a class="btn" href="/workspace">Launch CreditLens →</a>
+        </section>
+    </main>
+    <footer>
+        <div><a class="brand" href="/">◈ CreditLens.</a>
+            <p>Explainable credit intelligence.</p>
+        </div>
+        <div><b>Platform</b>
+            <p><a href="/workspace#assessment">Assessment</a></p><a href="/workspace#model">Model lab</a>
+        </div>
+        <div><b>Contact & project</b>
+            <p>MCA · Brainware University</p><a href="/workspace#about">Project team and methodology</a>
+        </div>
+    </footer>
+    <script type="module" src="/assets/landing.js"></script>
+</body>
+
+</html>
